@@ -9,9 +9,9 @@ public class CarLoanPayment {
         double P = scanner.nextInt();
         System.out.print("Down Payment: ");
         double D = scanner.nextInt();
-        System.out.print("Annual Rate: ");
+        System.out.print("Annual Rate in %: ");
         double R = scanner.nextInt();
-        System.out.print("Duration: ");
+        System.out.print("Duration in year: ");
         double Y = scanner.nextInt();
         double M = (P - D) * (1 + R * Y / 100) / (Y * 12);
         System.out.printf(Locale.US, "Monthly Payment: RM%.2f%n", M);
