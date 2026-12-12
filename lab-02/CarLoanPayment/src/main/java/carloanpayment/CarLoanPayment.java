@@ -14,6 +14,6 @@ public class CarLoanPayment {
         System.out.print("Duration in year: ");
         double Y = scanner.nextInt();
         double M = (P - D) * (1 + R * Y / 100) / (Y * 12);
-        System.out.printf(Locale.US, "Monthly Payment: RM%.2f%n", M);
+        System.out.printf(Locale.US, "Monthly Payment: RM%.2f%n", M); //lab2
     }
 }
